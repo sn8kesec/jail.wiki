@@ -26,6 +26,7 @@ Start with setup and profiles if this is your first time running Jail.
 | [GitHub](https://github.com/sn8kesec/jail/wiki/GitHub) | Ordinary `gh` login, the built-in Git workflow kit, and the optional GitHub App broker for repository-scoped tokens |
 | [Remote Control](https://github.com/sn8kesec/jail/wiki/Remote-Control) | Running Claude Code and Codex Remote Control sessions from a browser or mobile/desktop app |
 | [Security model](https://github.com/sn8kesec/jail/wiki/Security) | Filesystem, account, network, and sandbox boundaries, plus operational risks that remain in scope |
+| [Roadmap](https://github.com/sn8kesec/jail/wiki/Roadmap) | Planned work after the initial public release, in rough order |
 
 ## Planning your profiles first
 
